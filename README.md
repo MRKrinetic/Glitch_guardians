@@ -94,4 +94,4 @@ This application combines Optical Character Recognition (OCR), machine translati
 
 ## Contributing
 
-Feel free to submit issues and enhancement requests.
+Feel free to submit issues and enhancement requests. 
