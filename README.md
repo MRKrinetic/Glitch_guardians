@@ -93,5 +93,3 @@ This application combines Optical Character Recognition (OCR), machine translati
 [Your License Here]
 
 ## Contributing
-
-Feel free to submit issues and enhancement requests. 
